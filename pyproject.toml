@@ -1,0 +1,21 @@
+[project]
+name = "audio_emotion_lite"
+version = "0.1.0"
+description = "Lightweight speech emotion recognition with CNN/RF, Streamlit, ONNX, Docker"
+authors = [{name="AEL"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+
+[tool.pyright]
+include = ["audio_emotion_lite"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
